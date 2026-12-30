@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clark · 纠错复盘"
+  short_description: "从反复出现的问题提炼防错检查，用旧失败样本验证检查有效性"
+  default_prompt: "使用 $clark-reflect 复盘这次纠错，找出能阻止同类错误的最小检查。"
