@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clark · 指标优化"
+  short_description: "固定样本逐轮对比改动，用可复现指标决定保留、回退或停止"
+  default_prompt: "使用 $clark-improve 围绕一个可测目标做有上限的优化，比较改动前后。"
