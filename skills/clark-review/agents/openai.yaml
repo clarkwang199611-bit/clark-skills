@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clark · 影响检查"
+  short_description: "从失败样例追查影响范围，检查改动对相邻功能和旧数据的影响"
+  default_prompt: "使用 $clark-review 检查这次改动可能破坏的操作，给出可重现的证据。"
