@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clark · 任务分流"
+  short_description: "为复杂交付选择合适的复核、验收和交接流程，避免重复劳动"
+  default_prompt: "使用 $clark-mode 按目标和风险组织这次任务，给出可核实的交付结果。"
